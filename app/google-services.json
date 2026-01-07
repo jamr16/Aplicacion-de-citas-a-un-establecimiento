@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350359226186",
+    "project_id": "juani-27762",
+    "storage_bucket": "juani-27762.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350359226186:android:5b567c29a58be1a27de3b3",
+        "android_client_info": {
+          "package_name": "com.example.juani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc7u0eGlb7mXLYjcYhB1QdRjG5dqR8xRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
